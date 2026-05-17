@@ -3,6 +3,7 @@ import {
   HydrationBoundary,
   dehydrate,
 } from "@tanstack/react-query";
+
 import css from "./NotesPage.module.css";
 import NotesClient from "./Notes.client";
 import { fetchNotes } from "@/lib/api";
